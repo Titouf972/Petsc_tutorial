@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.28)
 
-set (CMAKE_CXX_COMPILER  "/usr/local/bin/g++")
-set(CMAKE_C_COMPILER "/usr/local/bin/gcc-15")
+set (CMAKE_CXX_COMPILER  "/opt/petsc/cea-oscar-opt-arch/bin/mpicxx")
+set(CMAKE_C_COMPILER "/opt/petsc/cea-oscar-opt-arch/bin/mpicc")
 set(CMAKE_CXX_COMPILER_ID "GNU")
     set(CMAKE_CXX_STANDARD 17)
 
@@ -23,7 +23,7 @@ set(CMAKE_INSTALL_RPATH_USE_LINK_PATH TRUE)
 set(PETSC $ENV{PETSC_DIR}/$ENV{PETSC_ARCH})
 set(ENV{PKG_CONFIG_PATH} ${PETSC}/lib/pkgconfig)
 
-set(CMAKE_CXX_COMPILER mpicxx)
+set(CMAKE_CXX_COMPILER "/opt/petsc/cea-oscar-opt-arch/bin/mpicxx")
 
 add_executable(solve1 test1.cpp)
 add_executable(Laplacian2D Laplacian2D.cpp)
