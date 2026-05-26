@@ -1,0 +1,4 @@
+{
+    "C_Cpp.default.compilerPath": "/opt/petsc/cea-oscar-opt-arch/bin/mpicxx",
+    "C_Cpp.errorSquiggles": "enabled"
+}

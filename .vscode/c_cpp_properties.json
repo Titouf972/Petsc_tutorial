@@ -4,11 +4,32 @@
             "name": "Mac",
             "includePath": [
                 "${workspaceFolder}/**",
-                "/usr/local/include"
+                "/usr/local/include/**",
+                "/opt/petsc/include/",
+                "/opt/petsc/cea-oscar-opt-arch/include"
+                
+                
+
             ],
             "defines": [],
             "cStandard": "c17",
-            "intelliSenseMode": "macos-clang-arm64"
+            "intelliSenseMode": "linux-gcc-x64",
+            "compilerPath": "/opt/petsc/cea-oscar-opt-arch/bin/mpicxx",
+            "cppStandard": "gnu++17"
+        },
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/local/include",
+                "/opt/petsc/cea-oscar-opt-arch/include/",
+                "/opt/petsc/include/"
+            ],
+            "defines": [],
+            "cStandard": "c17",
+            "intelliSenseMode": "linux-clang-x64",
+            "compilerPath": "/opt/petsc/cea-oscar-opt-arch/bin/mpicxx",
+            "cppStandard": "c++17"
         }
     ],
     "version": 4
